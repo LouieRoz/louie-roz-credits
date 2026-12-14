@@ -502,5 +502,17 @@ window.CREDITS = [
   ],
   "link": "https://open.spotify.com/track/7DLM8J3vwcGFysiZRqNZG2",
   "cover": "covers/7DLM8J3vwcGFysiZRqNZG2.jpg"
+ },
+ {
+  "title": "BLOODLINE",
+  "artist": "Timo",
+  "year": 2026,
+  "date": "2026-12-14",
+  "roles": [
+   "Producer",
+   "Recording Engineer"
+  ],
+  "link": "https://open.spotify.com/track/1S2On5ngeEwVUWpV5HwUBn",
+  "cover": "covers/1S2On5ngeEwVUWpV5HwUBn.jpg"
  }
 ];
