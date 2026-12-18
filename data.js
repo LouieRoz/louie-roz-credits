@@ -525,6 +525,6 @@ window.CREDITS = [
    "Composer"
   ],
   "link": "https://open.spotify.com/track/6G5H53kcuUDEQIYiyP2yZt",
-  "cover": ""
+  "cover": "covers/6G5H53kcuUDEQIYiyP2yZt.jpg"
  }
 ];
