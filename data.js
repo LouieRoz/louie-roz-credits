@@ -514,5 +514,17 @@ window.CREDITS = [
   ],
   "link": "https://open.spotify.com/track/1S2On5ngeEwVUWpV5HwUBn",
   "cover": "covers/1S2On5ngeEwVUWpV5HwUBn.jpg"
+ },
+ {
+  "title": "Blijf In Beweging",
+  "artist": "Udi Mars, Timo",
+  "year": 2026,
+  "date": "2026-12-17",
+  "roles": [
+   "Keyboardist",
+   "Composer"
+  ],
+  "link": "https://open.spotify.com/track/6G5H53kcuUDEQIYiyP2yZt",
+  "cover": ""
  }
 ];
