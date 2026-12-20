@@ -527,5 +527,17 @@ window.CREDITS = [
   ],
   "link": "https://open.spotify.com/track/6G5H53kcuUDEQIYiyP2yZt",
   "cover": "covers/6G5H53kcuUDEQIYiyP2yZt.jpg"
+ },
+ {
+  "title": "Bientu Disidi",
+  "artist": "Melsy",
+  "year": 2026,
+  "date": "2026-12-20",
+  "roles": [
+   "Recording Engineer",
+   "Mixing Engineer"
+  ],
+  "link": "https://open.spotify.com/track/4fS7d45NcVkNKSTMmKGmv3",
+  "cover": "covers/4fS7d45NcVkNKSTMmKGmv3.jpg"
  }
 ];
